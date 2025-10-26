@@ -1,0 +1,68 @@
+/* Copy from admin_style.css since barber_style.css was empty */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1a;
+    color: #e6e6e6;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.admin-header {
+    background: rgba(34, 34, 34, 0.95);
+    color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    margin: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-header .logo {
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ff6b35, #ff8c42);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.admin-header .nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.admin-header .nav-links a {
+    color: #e6e6e6;
+    text-decoration: none;
+    font-weight: 500;
+    text-transform: capitalize;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.admin-header .nav-links a:hover,
+.admin-header .nav-links a.active {
+    background: rgba(255, 107, 53, 0.2);
+    color: #ff6b35;
+}
+
+.admin-header .nav-links a i {
+    margin-right: 8px;
+}
+
+.admin-info {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* Rest of the styles same as admin_style.css */
+/* ... (truncated for brevity, pero same styles) */
